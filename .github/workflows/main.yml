@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+    - name: Test SSH connectivity
+      run: |
+        nc -zv -w 10 $SSH_HOST 22
     - name: SSH into Ubuntu VM and Deploy
       env:
         SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
