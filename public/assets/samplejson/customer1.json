@@ -1,12 +1,12 @@
 {
 	"id": 1,
-	"name": "John Straut",
-	"email": "jstraut@test.com",
+	"name": "Mobalorun",
+	"email": "mobat@test.com",
 	"phone": "123456789",
-	"city": "bangalore",
-	"state": "karnataka",
-	"country": "India",
-	"organization": "Company 1",
-	"jobProfile": "Software Developer",
+	"city": "london",
+	"state": "East London",
+	"country": "UK",
+	"organization": "Moba Org",
+	"jobProfile": "Senior Cloud and DevOps Engineer",
 	"additionalInfo": "Has Bought a lot of products before and a high Value Customer"
 }
